@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: spring-ai-rag-pgvector
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/rag}
+    username: ${DB_USER:rag}
+    password: ${DB_PASSWORD:rag}
+
+app:
+  # pgvector: real PostgreSQL + pgvector store. memory: in-process SimpleVectorStore for tests/demos without Docker.
+  vector-store: ${VECTOR_STORE:pgvector}
+  rag:
+    top-k: 4
+    similarity-threshold: 0.2
+    ingest-on-startup: true
+    table-name: rag_documents
+    eval:
+      min-retrieval-hit-rate: 0.8
+      min-keyword-accuracy: 0.8
+      min-refusal-accuracy: 1.0
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: never
+  metrics:
+    tags:
+      application: ${spring.application.name}
+
+server:
+  port: 8080

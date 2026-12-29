@@ -1,0 +1,14 @@
+# id	question	expectedDocId	expectedKeyword	answerable
+EV-01	Which document is missing for a cross-border customs hold?	customs-holds	commercial invoice	true
+EV-02	How long are failed-delivery parcels held at the delivery hub?	failed-delivery	7 calendar days	true
+EV-03	When can a delivery address be changed free of charge?	address-changes	free of charge	true
+EV-04	How fast must a damaged parcel be reported after delivery?	damaged-or-lost	48 hours	true
+EV-05	When are COD refunds processed?	refunds-and-cod	5 to 7 business days	true
+EV-06	Which items are not allowed in express parcels?	restricted-items	Batteries	true
+EV-07	How many business days does a standard domestic delivery take?	delivery-timelines	2 to 4 business days	true
+EV-08	How long do cross-border orders take after customs clearance?	delivery-timelines	4 to 6 business days	true
+EV-09	What is the compensation limit for a lost shipment?	damaged-or-lost	declared value	true
+EV-10	Can perishable food be shipped?	restricted-items	prior approval	true
+EV-11	What is the CEO's name?		NONE	false
+EV-12	Do you price-match competitors on electronics?		NONE	false
+EV-13	What is the weather in Riyadh tomorrow?		NONE	false
